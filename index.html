@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Big Workshop | Bespoke Metal Modular Furniture — Bhopal</title>
+  <meta name="description" content="The Big Workshop (TBW), 11 Mile Bypass Bhopal — Architectural Metal Modular Furniture for Homes, Offices, Cafes & Commercial Spaces. Crafted strictly on pre-booking." />
+  <link rel="icon" href="tbw-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-alabaster: #FAF7F2;
+      --bg-sand: #F1EAE0;
+      --bg-white: #FFFFFF;
+      --ink-walnut: #1C1714;
+      --ink-muted: #645A52;
+      --accent-copper: #C4622D;
+      --accent-copper-dark: #9F4A1D;
+      --accent-bronze: #B58338;
+      --accent-emerald: #15803D;
+      --border-light: rgba(28, 23, 20, 0.10);
+      --border-warm: rgba(181, 131, 56, 0.30);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg-alabaster);
+      color: var(--ink-walnut);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    .font-serif-lux {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      letter-spacing: -0.015em;
+    }
+    .font-mono { font-family: 'JetBrains Mono', monospace; }
+
+    /* Top Utility Strip */
+    .top-bar {
+      background: var(--bg-sand);
+      border-bottom: 1px solid var(--border-light);
+      padding: 9px 5%;
+      font-size: 12px;
+      color: var(--ink-muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .top-badge {
+      color: var(--accent-copper);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    /* Sticky Light Glass Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 247, 242, 0.90);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-light);
+      padding: 13px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .brand-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--ink-walnut);
+    }
+    .brand-logo-img {
+      height: 48px;
+      width: 48px;
+      object-fit: contain;
+      background: #FFFFFF;
+      border-radius: 10px;
+      padding: 3px;
+      border: 1px solid var(--border-warm);
+      box-shadow: 0 4px 12px rgba(28, 23, 20, 0.06);
+    }
+    .brand-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 700;
+      font-size: 21px;
+      line-height: 1.05;
+      letter-spacing: 0.02em;
+    }
+    .brand-sub {
+      font-size: 10.5px;
+      color: var(--accent-copper);
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    nav.desktop-nav { display: flex; gap: 26px; align-items: center; }
+    nav.desktop-nav a {
+      color: var(--ink-muted);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 500;
+      position: relative;
+      padding: 4px 0;
+      transition: color 0.25s;
+    }
+    nav.desktop-nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 1.5px;
+      background: var(--accent-copper);
+      transition: width 0.25s ease;
+    }
+    nav.desktop-nav a:hover { color: var(--accent-copper); }
+    nav.desktop-nav a:hover::after { width: 100%; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 24px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 14px;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s, background 0.25s;
+      position: relative;
+      overflow: hidden;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-copper {
+      background: linear-gradient(135deg, var(--accent-copper), var(--accent-copper-dark));
+      color: #FFFFFF;
+      box-shadow: 0 10px 24px rgba(196, 98, 45, 0.24);
+    }
+    .btn-copper::after {
+      content: "";
+      position: absolute;
+      top: 0; bottom: 0; width: 40%; left: -60%;
+      background: linear-gradient(100deg, transparent, rgba(255,255,255,0.35), transparent);
+      transition: left 0.6s ease;
+    }
+    .btn-copper:hover::after { left: 130%; }
+    .btn-outline {
+      background: var(--bg-white);
+      border: 1px solid var(--border-warm);
+      color: var(--ink-walnut);
+    }
+    .btn-outline:hover { border-color: var(--accent-copper); background: #FFFDF9; }
+    .btn-whatsapp {
+      background: var(--accent-emerald);
+      color: #FFFFFF;
+      box-shadow: 0 10px 24px rgba(21, 128, 61, 0.22);
+    }
+
+    /* Bright Editorial Hero Section */
+    .hero {
+      padding: 68px 5% 84px;
+      background:
+        radial-gradient(circle at 85% 15%, rgba(196, 98, 45, 0.08), transparent 45%),
+        radial-gradient(circle at 10% 85%, rgba(181, 131, 56, 0.10), transparent 45%),
+        var(--bg-alabaster);
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .hero-stagger > * {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: heroFadeUp 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .hero-stagger > *:nth-child(1) { animation-delay: 0.06s; }
+    .hero-stagger > *:nth-child(2) { animation-delay: 0.18s; }
+    .hero-stagger > *:nth-child(3) { animation-delay: 0.30s; }
+    .hero-stagger > *:nth-child(4) { animation-delay: 0.42s; }
+    .hero-stagger > *:nth-child(5) { animation-delay: 0.54s; }
+    @keyframes heroFadeUp { to { opacity: 1; transform: translateY(0); } }
+
+    .pill-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--bg-white);
+      border: 1px solid var(--border-warm);
+      color: var(--accent-copper);
+      font-size: 11.5px;
+      font-weight: 600;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 12px rgba(28, 23, 20, 0.04);
+    }
+    .pulse-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent-copper);
+      box-shadow: 0 0 0 0 rgba(196, 98, 45, 0.6);
+      animation: pulseRing 2s infinite;
+    }
+    @keyframes pulseRing {
+      0% { box-shadow: 0 0 0 0 rgba(196, 98, 45, 0.6); }
+      70% { box-shadow: 0 0 0 9px rgba(196, 98, 45, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(196, 98, 45, 0); }
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 700;
+      font-size: clamp(2.5rem, 4.8vw, 4.1rem);
+      line-height: 1.06;
+      margin-bottom: 18px;
+      color: var(--ink-walnut);
+    }
+    .hero h1 em {
+      font-style: italic;
+      color: var(--accent-copper);
+    }
+    .hero p {
+      color: var(--ink-muted);
+      font-size: 15.5px;
+      max-width: 550px;
+      margin-bottom: 28px;
+    }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 34px; }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border-light);
+    }
+    .metric-box strong {
+      display: block;
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 700;
+      font-size: 22px;
+      color: var(--ink-walnut);
+    }
+    .metric-box span { font-size: 12px; color: var(--ink-muted); }
+
+    .hero-visual {
+      position: relative;
+      border-radius: 22px;
+      overflow: hidden;
+      border: 1px solid var(--border-warm);
+      box-shadow: 0 24px 54px rgba(28, 23, 20, 0.14);
+      background: var(--bg-white);
+    }
+    .hero-visual img {
+      width: 100%;
+      height: 490px;
+      object-fit: cover;
+      display: block;
+      animation: kenBurns 18s ease-in-out infinite alternate;
+    }
+    @keyframes kenBurns {
+      0% { transform: scale(1); }
+      100% { transform: scale(1.06); }
+    }
+    .hero-floating-card {
+      position: absolute;
+      bottom: 18px;
+      left: 18px;
+      right: 18px;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--border-warm);
+      border-radius: 14px;
+      padding: 14px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      box-shadow: 0 10px 25px rgba(28, 23, 20, 0.08);
+    }
+
+    /* Section Headers */
+    .section-header {
+      max-width: 720px;
+      margin-bottom: 44px;
+    }
+    .section-eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--accent-copper);
+      font-weight: 600;
+      margin-bottom: 10px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .section-eyebrow::before {
+      content: "";
+      width: 18px;
+      height: 1px;
+      background: var(--accent-copper);
+    }
+    .section-header h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 700;
+      font-size: clamp(2rem, 3.8vw, 3rem);
+      line-height: 1.1;
+      margin-bottom: 12px;
+      color: var(--ink-walnut);
+    }
+    .section-header h2 em {
+      font-style: italic;
+      color: var(--accent-copper);
+    }
+
+    /* Signature Collections (Gallery White Section) */
+    .section-white {
+      background: var(--bg-white);
+      padding: 84px 5%;
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+    .showcase-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+    }
+    .showcase-card {
+      background: var(--bg-alabaster);
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--border-light);
+      box-shadow: 0 12px 30px rgba(28, 23, 20, 0.05);
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s, border-color 0.35s;
+    }
+    .showcase-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--border-warm);
+      box-shadow: 0 22px 44px rgba(28, 23, 20, 0.10);
+    }
+    .showcase-img-wrap {
+      height: 255px;
+      overflow: hidden;
+      position: relative;
+    }
+    .showcase-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+    .showcase-card:hover .showcase-img-wrap img { transform: scale(1.06); }
+    .tag-corner {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--ink-walnut);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 600;
+      font-family: 'JetBrains Mono', monospace;
+      border: 1px solid var(--border-warm);
+    }
+    .showcase-body { padding: 24px; }
+    .showcase-body h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 700;
+      font-size: 24px;
+      margin-bottom: 8px;
+      color: var(--ink-walnut);
+    }
+    .showcase-body p { font-size: 14px; color: var(--ink-muted); margin-bottom: 16px; }
+    .card-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--accent-copper);
+      font-weight: 700;
+      font-size: 13.5px;
+      text-decoration: none;
+    }
+
+    /* Warm Sandstone Section: 6 Modular Categories */
+    .section-sand {
+      background: var(--bg-sand);
+      padding: 84px 5%;
+    }
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .cat-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-radius: 16px;
+      padding: 26px;
+      box-shadow: 0 8px 24px rgba(28, 23, 20, 0.04);
+      transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s;
+    }
+    .cat-card:hover {
+      border-color: var(--accent-copper);
+      transform: translateY(-4px);
+      box-shadow: 0 16px 34px rgba(28, 23, 20, 0.08);
+    }
+    .cat-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      color: var(--accent-copper);
+      font-weight: 600;
+      margin-bottom: 10px;
+      display: block;
+    }
+    .cat-card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 700;
+      font-size: 22px;
+      margin-bottom: 8px;
+      color: var(--ink-walnut);
+    }
+    .cat-card p { font-size: 14px; color: var(--ink-muted); margin-bottom: 16px; }
+
+    /* Interactive Pre-Booking Configurator (Alabaster Light Theme) */
+    .config-section {
+      background:
+        radial-gradient(circle at 80% 20%, rgba(196, 98, 45, 0.07), transparent 50%),
+        var(--bg-alabaster);
+      padding: 84px 5%;
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+    .config-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 34px;
+      align-items: start;
+    }
+    .config-panel {
+      background: var(--bg-white);
+      border: 1px solid var(--border-warm);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 16px 40px rgba(28, 23, 20, 0.05);
+    }
+    .option-group { margin-bottom: 22px; }
+    .option-label {
+      display: block;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      color: var(--accent-copper);
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+    .pill-choices { display: flex; flex-wrap: wrap; gap: 9px; }
+    .choice-btn {
+      background: var(--bg-alabaster);
+      border: 1px solid var(--border-light);
+      color: var(--ink-walnut);
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .choice-btn:hover { border-color: var(--accent-bronze); }
+    .choice-btn.active {
+      background: rgba(196, 98, 45, 0.12);
+      border-color: var(--accent-copper);
+      color: var(--accent-copper-dark);
+      font-weight: 700;
+    }
+    .input-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .field-input {
+      width: 100%;
+      background: var(--bg-alabaster);
+      border: 1px solid var(--border-light);
+      border-radius: 10px;
+      padding: 12px 14px;
+      color: var(--ink-walnut);
+      font-family: inherit;
+      font-size: 14px;
+    }
+    .field-input:focus { outline: none; border-color: var(--accent-copper); background: #FFFFFF; }
+
+    .summary-card {
+      background: linear-gradient(160deg, #FFFFFF, #F5EFE6);
+      border: 1.5px solid var(--border-warm);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 20px 44px rgba(28, 23, 20, 0.07);
+    }
+    .summary-line {
+      display: flex;
+      justify-content: space-between;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border-light);
+      font-size: 14px;
+      gap: 12px;
+    }
+    .summary-line span:first-child { color: var(--ink-muted); }
+    .summary-line strong { color: var(--ink-walnut); text-align: right; }
+
+    /* 4-Step Pre-Booking Process */
+    .process-section {
+      background: var(--bg-white);
+      padding: 80px 5%;
+    }
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    .step-card {
+      background: var(--bg-alabaster);
+      border-radius: 16px;
+      padding: 24px;
+      border: 1px solid var(--border-light);
+    }
+    .step-badge {
+      display: inline-block;
+      background: var(--bg-white);
+      color: var(--accent-copper);
+      border: 1px solid var(--border-warm);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 14px;
+    }
+    .step-card h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 700;
+      font-size: 21px;
+      margin-bottom: 8px;
+      color: var(--ink-walnut);
+    }
+    .step-card p { font-size: 13.5px; color: var(--ink-muted); }
+
+    /* Warm Sandstone Footer (No Dark Black Footer) */
+    footer {
+      background: var(--bg-sand);
+      border-top: 1px solid var(--border-warm);
+      padding: 56px 5% 88px;
+      color: var(--ink-muted);
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 36px;
+      padding-bottom: 34px;
+      border-bottom: 1px solid var(--border-light);
+    }
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 13px;
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Floating WhatsApp */
+    .wa-float {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      z-index: 99;
+      background: var(--accent-emerald);
+      color: #fff;
+      padding: 13px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 13px;
+      text-decoration: none;
+      box-shadow: 0 12px 28px rgba(21, 128, 61, 0.35);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    @media (max-width: 960px) {
+      nav.desktop-nav { display: none; }
+      .hero, .config-grid, .footer-grid { grid-template-columns: 1fr; }
+      .showcase-grid, .cat-grid { grid-template-columns: 1fr; }
+      .steps-grid { grid-template-columns: 1fr 1fr; }
+      .hero-visual img { height: 350px; }
+    }
+    @media (max-width: 560px) {
+      .steps-grid, .input-row { grid-template-columns: 1fr; }
+      .hero-metrics { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Utility Strip -->
+  <div class="top-bar">
+    <div>📍 <strong>11 Mile Bypass Road, Bhopal (M.P.)</strong> &nbsp;•&nbsp; Custom Steel &amp; Wood Fabrication Studio</div>
+    <div class="top-badge font-mono">● Strictly Built-to-Order • Only Pre-Booking Accepted</div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header>
+    <a href="#" class="brand-wrap">
+      <img src="tbw-logo.png" alt="The Big Workshop Logo" class="brand-logo-img" />
+      <div>
+        <div class="brand-title">THE BIG WORKSHOP</div>
+        <div class="brand-sub">Metal Modular Furniture</div>
+      </div>
+    </a>
+
+    <nav class="desktop-nav">
+      <a href="#collections">Collections</a>
+      <a href="#categories">Modular Range</a>
+      <a href="#prebook">Pre-Booking Studio</a>
+      <a href="#process">How It Works</a>
+      <a href="#location">11 Mile Bypass</a>
+    </nav>
+
+    <div>
+      <a href="#prebook" class="btn btn-copper" style="padding:10px 18px; font-size:13px;">Pre-Book Order</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-stagger">
+      <div class="pill-tag font-mono">
+        <span class="pulse-dot"></span>
+        ONLY PRE-BOOKING ACCEPTED • BHOPAL
+      </div>
+      <h1>Architectural <em>Metal Modular Furniture</em> Crafted to Your Dimensions.</h1>
+      <p>
+        From heavy-gauge powder-coated steel workstations and solid wood executive desks to industrial cafe seating and commercial racking—every piece at <strong>The Big Workshop (11 Mile Bypass)</strong> is custom-fabricated strictly on pre-booking.
+      </p>
+      <div class="hero-ctas">
+        <a href="#prebook" class="btn btn-copper">Configure &amp; Pre-Book Now →</a>
+        <a href="#collections" class="btn btn-outline">Explore Modular Catalogue</a>
+      </div>
+      <div class="hero-metrics">
+        <div class="metric-box">
+          <strong>100% Bespoke</strong>
+          <span>Zero mass-produced stock</span>
+        </div>
+        <div class="metric-box">
+          <strong>Heavy-Gauge MS/SS</strong>
+          <span>Anti-rust powder-coated finish</span>
+        </div>
+        <div class="metric-box">
+          <strong>Home &amp; Commercial</strong>
+          <span>Single units to bulk cafe/office orders</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual reveal">
+      <img src="hero-furniture.jpg" alt="The Big Workshop Metal Modular Furniture Showroom" />
+      <div class="hero-floating-card">
+        <div>
+          <div class="font-mono" style="font-size:10.5px; color:var(--accent-copper); font-weight:600;">FABRICATION HUB</div>
+          <strong style="font-size:14px; color:var(--ink-walnut);">11 Mile Bypass Road, Bhopal</strong>
+        </div>
+        <span class="font-mono" style="font-size:10.5px; background:rgba(196,98,45,0.12); color:var(--accent-copper-dark); padding:6px 11px; border-radius:8px; border:1px solid rgba(196,98,45,0.35); font-weight:600;">PRE-BOOKING OPEN</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Signature Collections -->
+  <section id="collections" class="section-white">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Signature Fabrication</span>
+      <h2>Engineered Steel. <em>Warm Solid Wood.</em> Built for Decades.</h2>
+      <p style="color:var(--ink-muted);">Because we accept orders strictly on pre-booking, every frame thickness, shelf depth, and powder-coat finish is tailored to your exact floor plan.</p>
+    </div>
+
+    <div class="showcase-grid">
+      <div class="showcase-card reveal">
+        <div class="showcase-img-wrap">
+          <span class="tag-corner">OFFICE &amp; HOME STUDIO</span>
+          <img src="metal-desk.jpg" alt="Modular Metal and Teak Wood Executive Desk" loading="lazy" />
+        </div>
+        <div class="showcase-body">
+          <h3>Modular Metal &amp; Wood Desks</h3>
+          <p>Matte black powder-coated steel frames paired with solid teak/oak tops, cable risers, and lockable steel drawer pedestals.</p>
+          <a href="#prebook" class="card-link" onclick="selectPreset('Office & Home Modular Desk')">Pre-Book Custom Size →</a>
+        </div>
+      </div>
+
+      <div class="showcase-card reveal">
+        <div class="showcase-img-wrap">
+          <span class="tag-corner">CAFE &amp; HOSPITALITY</span>
+          <img src="cafe-furniture.jpg" alt="Custom Industrial Cafe Tables and Bar Stools" loading="lazy" />
+        </div>
+        <div class="showcase-body">
+          <h3>Cafe, Bistro &amp; Bar Seating</h3>
+          <p>High-durability industrial dining tables, stackable metal chairs, bar stools, and overhead suspended steel display racks.</p>
+          <a href="#prebook" class="card-link" onclick="selectPreset('Cafe & Restaurant Seating')">Pre-Book Bulk / Set →</a>
+        </div>
+      </div>
+
+      <div class="showcase-card reveal">
+        <div class="showcase-img-wrap">
+          <span class="tag-corner">MODULAR STORAGE</span>
+          <img src="modular-rack.jpg" alt="Heavy Duty Modular Metal Storage Racks" loading="lazy" />
+        </div>
+        <div class="showcase-body">
+          <h3>Heavy-Duty Racks &amp; Wardrobes</h3>
+          <p>Boltless and welded modular shelving systems, open walk-in metal wardrobes, and retail showroom display units.</p>
+          <a href="#prebook" class="card-link" onclick="selectPreset('Heavy-Duty Modular Racks')">Pre-Book Dimensions →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 Modular Product Categories -->
+  <section id="categories" class="section-sand">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Custom Capabilities</span>
+      <h2>What We Fabricate on <em>Pre-Booking</em></h2>
+      <p style="color:var(--ink-muted);">Every unit is precision-welded, ground smooth, and oven-cured at our 11 Mile Bypass workshop.</p>
+    </div>
+
+    <div class="cat-grid">
+      <div class="cat-card reveal">
+        <span class="cat-num">01 / WORKSPACES</span>
+        <h3>Executive Desks &amp; Workstations</h3>
+        <p>Linear multi-seater office pods, L-shaped architect tables, and ergonomic home-office desks with integrated wiring channels.</p>
+        <a href="#prebook" class="card-link" onclick="selectPreset('Office & Home Modular Desk')">Select for Pre-Booking →</a>
+      </div>
+      <div class="cat-card reveal">
+        <span class="cat-num">02 / HOSPITALITY</span>
+        <h3>Cafe Tables, Stools &amp; Counters</h3>
+        <p>Complete cafe and restaurant furniture packages—MS/SS table bases, bar counters, and wall-mounted bottle/cup racks.</p>
+        <a href="#prebook" class="card-link" onclick="selectPreset('Cafe & Restaurant Seating')">Select for Pre-Booking →</a>
+      </div>
+      <div class="cat-card reveal">
+        <span class="cat-num">03 / STORAGE</span>
+        <h3>Slotted &amp; Modular Storage Racks</h3>
+        <p>High-load warehouse racks, garage tool organizers, and modern living-room metal-and-wood bookshelves.</p>
+        <a href="#prebook" class="card-link" onclick="selectPreset('Heavy-Duty Modular Racks')">Select for Pre-Booking →</a>
+      </div>
+      <div class="cat-card reveal">
+        <span class="cat-num">04 / RESIDENTIAL</span>
+        <h3>Metal Wardrobes, Beds &amp; TV Units</h3>
+        <p>Termite-proof, contemporary steel frame beds, open modular closet systems, and floating industrial media consoles.</p>
+        <a href="#prebook" class="card-link" onclick="selectPreset('Modular Wardrobe / Bed / TV Unit')">Select for Pre-Booking →</a>
+      </div>
+      <div class="cat-card reveal">
+        <span class="cat-num">05 / RETAIL</span>
+        <h3>Showroom &amp; Boutique Fixtures</h3>
+        <p>Garment hanging racks, footwear display gondolas, and centre island tables built to match your store's interior theme.</p>
+        <a href="#prebook" class="card-link" onclick="selectPreset('Retail Showroom Display Fixtures')">Select for Pre-Booking →</a>
+      </div>
+      <div class="cat-card reveal">
+        <span class="cat-num">06 / ARCHITECTURAL</span>
+        <h3>MS/SS Partitions &amp; Loft Frames</h3>
+        <p>Grid glass-and-metal office partitions, mezzanine frames, and custom staircases fabricated to site measurements.</p>
+        <a href="#prebook" class="card-link" onclick="selectPreset('Architectural Partition / Custom Frame')">Select for Pre-Booking →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Pre-Booking Configurator -->
+  <section id="prebook" class="config-section">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Direct Workshop Slot Reservation</span>
+      <h2>Configure Your <em>Custom Pre-Booking</em></h2>
+      <p style="color:var(--ink-muted);">Select your furniture type, metal finish, and order scale below—your specification summary will open directly on WhatsApp for quote and slot confirmation.</p>
+    </div>
+
+    <div class="config-grid">
+      <div class="config-panel reveal">
+        <div class="option-group">
+          <label class="option-label">1. Select Furniture Category</label>
+          <div class="pill-choices" id="catChoices">
+            <button type="button" class="choice-btn active" data-val="Office & Home Modular Desk">Office &amp; Home Modular Desk</button>
+            <button type="button" class="choice-btn" data-val="Cafe & Restaurant Seating">Cafe &amp; Restaurant Seating</button>
+            <button type="button" class="choice-btn" data-val="Heavy-Duty Modular Racks">Heavy-Duty Modular Racks</button>
+            <button type="button" class="choice-btn" data-val="Modular Wardrobe / Bed / TV Unit">Wardrobe / Bed / TV Unit</button>
+            <button type="button" class="choice-btn" data-val="Retail Showroom Display Fixtures">Retail Display Fixtures</button>
+            <button type="button" class="choice-btn" data-val="Architectural Partition / Custom Frame">Custom Partition / Frame</button>
+          </div>
+        </div>
+
+        <div class="option-group">
+          <label class="option-label">2. Metal &amp; Top Finish</label>
+          <div class="pill-choices" id="finishChoices">
+            <button type="button" class="choice-btn active" data-val="Matte Black Powder-Coated + Wood Top">Matte Black Steel + Wood</button>
+            <button type="button" class="choice-btn" data-val="Full Powder-Coated Steel (All-Metal)">All-Metal Powder-Coated</button>
+            <button type="button" class="choice-btn" data-val="Brushed Stainless Steel (SS 304)">Brushed SS 304</button>
+            <button type="button" class="choice-btn" data-val="Antique Bronze / Custom RAL Shade">Bronze / Custom Shade</button>
+          </div>
+        </div>
+
+        <div class="option-group">
+          <label class="option-label">3. Order Scale</label>
+          <div class="pill-choices" id="scaleChoices">
+            <button type="button" class="choice-btn active" data-val="Single Custom Piece (Home / Studio)">Single Custom Piece</button>
+            <button type="button" class="choice-btn" data-val="Multi-Unit Room / Office Set (2–5 Units)">2–5 Units Set</button>
+            <button type="button" class="choice-btn" data-val="Bulk Commercial / Cafe Order (6+ Units)">Bulk Commercial (6+ Units)</button>
+          </div>
+        </div>
+
+        <div class="input-row">
+          <input type="text" id="custName" class="field-input" placeholder="Your Name *" required />
+          <input type="text" id="custArea" class="field-input" placeholder="Area / City (e.g. Kolar Rd, Bhopal)" />
+        </div>
+        <input type="text" id="custDims" class="field-input" placeholder="Approx. Dimensions or Notes (e.g. 6ft x 2.5ft desk, or have reference photo)" />
+      </div>
+
+      <div class="summary-card reveal">
+        <span class="section-eyebrow">Pre-Booking Specification Sheet</span>
+        <h3 style="font-family:'Cormorant Garamond',serif; font-size:26px; margin-bottom:14px; color:var(--ink-walnut);">The Big Workshop — Job Brief</h3>
+
+        <div class="summary-line"><span>Category</span><strong id="sumCat">Office &amp; Home Modular Desk</strong></div>
+        <div class="summary-line"><span>Finish</span><strong id="sumFinish">Matte Black Powder-Coated + Wood Top</strong></div>
+        <div class="summary-line"><span>Order Scale</span><strong id="sumScale">Single Custom Piece (Home / Studio)</strong></div>
+        <div class="summary-line"><span>Workshop</span><strong>11 Mile Bypass, Bhopal</strong></div>
+        <div class="summary-line" style="border-bottom:none;"><span>Booking Mode</span><strong style="color:var(--accent-copper);">Pre-Booking Slot Only</strong></div>
+
+        <p style="font-size:13px; color:var(--ink-muted); margin:16px 0 20px;">
+          Clicking below opens WhatsApp with your exact specifications pre-filled. You can also attach your reference photo or sketch right in the chat.
+        </p>
+
+        <button type="button" onclick="sendWhatsAppBooking()" class="btn btn-whatsapp" style="width:100%; padding:15px; font-size:15px;">
+          Send Pre-Booking Request on WhatsApp →
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-Step Pre-Booking Process -->
+  <section id="process" class="process-section">
+    <div class="section-header reveal">
+      <span class="section-eyebrow">Transparent Workflow</span>
+      <h2>How Our <em>Pre-Booking</em> Fabrication Works</h2>
+    </div>
+
+    <div class="steps-grid">
+      <div class="step-card reveal">
+        <span class="step-badge">STEP 01</span>
+        <h3>Share Idea or Dimensions</h3>
+        <p>Send your room measurements, rough sketch, or a reference photo on WhatsApp to lock your consultation slot.</p>
+      </div>
+      <div class="step-card reveal">
+        <span class="step-badge">STEP 02</span>
+        <h3>Gauge &amp; Quote Approval</h3>
+        <p>We finalize MS/SS pipe gauge, wood grade, powder-coating color, and an upfront transparent estimate.</p>
+      </div>
+      <div class="step-card reveal">
+        <span class="step-badge">STEP 03</span>
+        <h3>11 Mile Bypass Fabrication</h3>
+        <p>Precision cutting, MIG/TIG welding, seamless grinding, and oven-baked powder coating at our Bhopal unit.</p>
+      </div>
+      <div class="step-card reveal">
+        <span class="step-badge">STEP 04</span>
+        <h3>Delivery &amp; Installation</h3>
+        <p>Safe transport and on-site modular assembly at your home, office, cafe, or retail showroom.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="location">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-wrap" style="margin-bottom:14px;">
+          <img src="tbw-logo.png" alt="The Big Workshop" class="brand-logo-img" />
+          <div>
+            <div class="brand-title">THE BIG WORKSHOP</div>
+            <div class="brand-sub">Metal Modular Furniture</div>
+          </div>
+        </div>
+        <p style="font-size:14px; max-width:360px;">
+          Bespoke metal and wood modular furniture fabricated strictly on pre-booking for homes, offices, cafes, and commercial spaces across Bhopal.
+        </p>
+      </div>
+
+      <div>
+        <h4 style="color:var(--ink-walnut); margin-bottom:12px; font-family:'Cormorant Garamond',serif; font-size:21px;">Workshop Location</h4>
+        <p style="font-size:14px; margin-bottom:12px;">
+          📍 <strong>11 Mile Bypass Road</strong>,<br/>
+          Bhopal, Madhya Pradesh
+        </p>
+        <a href="https://www.google.com/maps/search/?api=1&query=11+Mile+Bypass+Bhopal" target="_blank" class="card-link">Open 11 Mile Bypass on Maps →</a>
+      </div>
+
+      <div>
+        <h4 style="color:var(--ink-walnut); margin-bottom:12px; font-family:'Cormorant Garamond',serif; font-size:21px;">Pre-Booking Desk</h4>
+        <p style="font-size:14px; margin-bottom:14px;">
+          Custom orders accepted via WhatsApp pre-booking only.<br/>
+          📞 <a href="https://wa.me/917987822423" target="_blank" style="color:var(--accent-copper); font-weight:700; text-decoration:none;">+91 79878 22423</a>
+        </p>
+        <a href="#prebook" class="btn btn-copper" style="padding:10px 18px; font-size:13px;">Reserve Pre-Booking Slot</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 The Big Workshop • Metal Modular Furniture, Bhopal</span>
+      <span class="font-mono" style="color:var(--accent-copper); font-weight:600;">ONLY PRE-BOOKING ACCEPTED</span>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp CTA -->
+  <a href="javascript:void(0)" onclick="sendWhatsAppBooking()" class="wa-float">
+    <span>💬 Pre-Book on WhatsApp</span>
+  </a>
+
+  <script>
+    // Client WhatsApp number (verify full 10-digit mobile number before final domain launch)
+    const WHATSAPP_NUMBER = '917987822423';
+
+    let state = {
+      cat: 'Office & Home Modular Desk',
+      finish: 'Matte Black Powder-Coated + Wood Top',
+      scale: 'Single Custom Piece (Home / Studio)'
+    };
+
+    function bindPills(containerId, key, summaryId) {
+      const wrap = document.getElementById(containerId);
+      wrap.querySelectorAll('.choice-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          wrap.querySelectorAll('.choice-btn').forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          state[key] = btn.dataset.val;
+          document.getElementById(summaryId).textContent = state[key];
+        });
+      });
+    }
+
+    bindPills('catChoices', 'cat', 'sumCat');
+    bindPills('finishChoices', 'finish', 'sumFinish');
+    bindPills('scaleChoices', 'scale', 'sumScale');
+
+    function selectPreset(categoryName) {
+      const wrap = document.getElementById('catChoices');
+      wrap.querySelectorAll('.choice-btn').forEach(btn => {
+        const match = btn.dataset.val === categoryName;
+        btn.classList.toggle('active', match);
+        if (match) {
+          state.cat = categoryName;
+          document.getElementById('sumCat').textContent = categoryName;
+        }
+      });
+    }
+
+    function sendWhatsAppBooking() {
+      const name = document.getElementById('custName').value.trim();
+      const area = document.getElementById('custArea').value.trim();
+      const dims = document.getElementById('custDims').value.trim();
+
+      const lines = [
+        'Hello *The Big Workshop*, I want to place a *Pre-Booking Inquiry* for Metal Modular Furniture:',
+        '',
+        '• *Category:* ' + state.cat,
+        '• *Finish:* ' + state.finish,
+        '• *Order Scale:* ' + state.scale
+      ];
+      if (name) lines.push('• *Name:* ' + name);
+      if (area) lines.push('• *Location:* ' + area);
+      if (dims) lines.push('• *Dimensions / Notes:* ' + dims);
+      lines.push('', 'Please share design options, estimate, and pre-booking slot availability.');
+
+      const encoded = encodeURIComponent(lines.join('\n'));
+      const base = WHATSAPP_NUMBER.length >= 12 ? 'https://wa.me/' + WHATSAPP_NUMBER : 'https://api.whatsapp.com/send';
+      window.open(base + '?text=' + encoded, '_blank');
+    }
+
+    // Scroll reveal observer
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
